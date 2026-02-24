@@ -1,0 +1,20 @@
+{
+  "name": "atta-netlify-image-optimizer",
+  "version": "1.0.0",
+  "description": "A Netlify plugin to optimize images and convert to WebP automatically.",
+  "main": "index.js",
+  "keywords": ["netlify", "plugin", "image", "optimizer", "webp", "sharp"],
+  "author": "Atta e Rabi",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+     "build": "echo 'Building plugin...' && exit 0",
+  "lint": "echo 'Linting not set up'"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "fs-extra": "^11.3.3",
+    "sharp": "^0.34.5",
+    "svgo": "^4.0.0"
+  }
+}
